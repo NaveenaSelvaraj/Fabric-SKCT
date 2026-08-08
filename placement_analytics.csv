@@ -1,0 +1,241 @@
+StudentID,Department,CGPA,PrimarySkill,Internships,PlacementStatus,SalaryLPA
+S001,CSE,7.84,SQL,0,Placed,5.6
+S002,CSE,8.34,Power BI,2,Placed,4.2
+S003,CSE,9.46,Machine Learning,1,Placed,6.5
+S004,IT,6.99,Machine Learning,1,Placed,10.2
+S005,ECE,7.3,Python,1,Placed,10.4
+S006,CSE,8.86,Java,3,Placed,7.1
+S007,IT,6.8,Machine Learning,2,Placed,5.5
+S008,CSE,6.2,Java,3,Placed,7.4
+S009,ECE,7.44,Machine Learning,3,Placed,4.5
+S010,IT,6.05,Java,3,Placed,11.7
+S011,AI&DS,6.37,Cloud,2,Placed,7.0
+S012,ECE,7.27,Power BI,0,Not Placed,0
+S013,CSE,7.75,Machine Learning,1,Placed,8.4
+S014,IT,7.98,Machine Learning,1,Placed,3.3
+S015,ECE,9.16,Python,3,Placed,4.1
+S016,IT,7.34,Machine Learning,2,Placed,3.5
+S017,IT,6.22,Cloud,1,Placed,8.8
+S018,CSE,6.33,Cloud,1,Not Placed,0
+S019,IT,9.4,Machine Learning,1,Placed,7.3
+S020,AI&DS,8.43,Power BI,3,Placed,9.1
+S021,AI&DS,6.98,Python,2,Placed,6.6
+S022,CSE,9.78,Power BI,2,Placed,3.8
+S023,ECE,8.32,SQL,3,Placed,8.0
+S024,IT,6.83,Machine Learning,0,Placed,9.5
+S025,ECE,6.13,Python,2,Placed,3.4
+S026,AI&DS,6.57,Machine Learning,0,Placed,9.0
+S027,ECE,6.58,Power BI,3,Placed,7.7
+S028,IT,7.82,Java,0,Not Placed,0
+S029,AI&DS,7.46,Machine Learning,3,Placed,7.9
+S030,IT,7.27,Power BI,3,Placed,12.0
+S031,AI&DS,7.39,Power BI,0,Placed,9.9
+S032,AI&DS,8.46,SQL,0,Placed,9.0
+S033,ECE,8.64,Python,2,Placed,11.0
+S034,CSE,8.79,SQL,0,Placed,9.5
+S035,ECE,7.86,Python,2,Placed,11.7
+S036,IT,9.67,Python,0,Placed,6.2
+S037,CSE,7.54,SQL,3,Placed,10.9
+S038,IT,8.82,SQL,0,Placed,4.4
+S039,CSE,7.79,Cloud,0,Not Placed,0
+S040,IT,6.05,Machine Learning,0,Not Placed,0
+S041,ECE,7.73,SQL,0,Placed,4.1
+S042,AI&DS,8.26,Cloud,1,Placed,5.0
+S043,CSE,9.08,Machine Learning,3,Placed,11.8
+S044,IT,7.22,SQL,0,Placed,6.2
+S045,ECE,7.04,Java,1,Placed,8.1
+S046,ECE,6.93,Cloud,0,Not Placed,0
+S047,IT,8.96,Python,3,Placed,3.3
+S048,ECE,8.69,Cloud,2,Placed,10.3
+S049,ECE,8.63,SQL,1,Placed,7.8
+S050,ECE,6.91,SQL,0,Not Placed,0
+S051,CSE,8.33,Python,2,Placed,3.2
+S052,CSE,6.73,Cloud,0,Not Placed,0
+S053,CSE,7.76,Machine Learning,1,Placed,4.9
+S054,IT,8.6,Java,3,Placed,9.1
+S055,AI&DS,6.21,Power BI,2,Not Placed,0
+S056,IT,7.27,Java,0,Not Placed,0
+S057,IT,9.51,SQL,1,Placed,7.5
+S058,CSE,6.27,SQL,3,Placed,6.1
+S059,IT,8.84,Power BI,1,Placed,6.1
+S060,CSE,6.9,Java,1,Not Placed,0
+S061,CSE,6.28,Cloud,3,Placed,7.0
+S062,CSE,9.53,Java,1,Placed,4.4
+S063,IT,8.4,Power BI,1,Placed,3.5
+S064,AI&DS,7.07,Python,3,Placed,4.7
+S065,CSE,6.84,Power BI,1,Placed,8.8
+S066,ECE,8.2,Cloud,1,Placed,10.7
+S067,ECE,9.28,SQL,3,Placed,5.7
+S068,CSE,8.8,SQL,1,Placed,8.3
+S069,ECE,9.47,Python,3,Placed,3.6
+S070,IT,8.79,Cloud,0,Placed,6.7
+S071,ECE,7.72,SQL,0,Placed,3.3
+S072,IT,9.61,SQL,2,Placed,8.9
+S073,ECE,6.06,Machine Learning,2,Not Placed,0
+S074,CSE,9.26,Machine Learning,0,Placed,7.3
+S075,ECE,9.32,Java,1,Placed,6.5
+S076,IT,8.67,Python,0,Placed,9.3
+S077,AI&DS,7.13,Power BI,1,Placed,3.9
+S078,AI&DS,8.8,Python,2,Placed,4.2
+S079,IT,7.77,Python,2,Placed,8.9
+S080,IT,8.13,SQL,1,Placed,5.3
+S081,AI&DS,8.47,Machine Learning,1,Placed,9.9
+S082,AI&DS,7.34,Power BI,3,Placed,3.8
+S083,AI&DS,7.72,Cloud,0,Placed,7.9
+S084,ECE,7.72,Power BI,0,Not Placed,0
+S085,IT,6.33,Java,1,Not Placed,0
+S086,ECE,6.42,Power BI,0,Not Placed,0
+S087,CSE,6.57,SQL,0,Not Placed,0
+S088,CSE,7.8,Java,3,Placed,3.4
+S089,AI&DS,6.24,SQL,2,Placed,6.2
+S090,AI&DS,7.85,Machine Learning,3,Placed,8.2
+S091,AI&DS,6.65,Power BI,1,Not Placed,0
+S092,CSE,8.93,Python,1,Placed,7.2
+S093,CSE,8.35,SQL,2,Placed,4.7
+S094,ECE,6.61,Python,0,Placed,8.3
+S095,AI&DS,6.99,SQL,1,Placed,3.5
+S096,AI&DS,9.72,SQL,2,Placed,11.8
+S097,ECE,6.46,Python,3,Placed,10.0
+S098,AI&DS,9.53,SQL,0,Placed,8.0
+S099,CSE,8.46,Power BI,3,Placed,11.7
+S100,ECE,9.04,Machine Learning,3,Placed,4.2
+S101,CSE,9.42,SQL,0,Placed,6.7
+S102,CSE,7.69,Python,2,Placed,8.8
+S103,ECE,8.97,Power BI,1,Placed,7.9
+S104,IT,8.57,Python,3,Placed,6.0
+S105,AI&DS,9.45,Power BI,3,Placed,10.7
+S106,ECE,7.47,Python,2,Placed,5.9
+S107,ECE,9.32,Python,1,Placed,7.1
+S108,ECE,9.05,Power BI,1,Placed,11.7
+S109,CSE,8.77,Java,1,Placed,8.5
+S110,ECE,6.79,Java,2,Not Placed,0
+S111,ECE,6.34,Java,2,Not Placed,0
+S112,ECE,8.7,SQL,1,Placed,6.6
+S113,ECE,6.16,Power BI,2,Not Placed,0
+S114,ECE,6.85,Python,1,Not Placed,0
+S115,CSE,6.47,Machine Learning,2,Placed,7.5
+S116,AI&DS,6.11,Power BI,3,Placed,3.8
+S117,ECE,8.21,Cloud,3,Placed,8.7
+S118,AI&DS,9.7,Python,2,Placed,8.3
+S119,CSE,6.62,Python,1,Not Placed,0
+S120,AI&DS,7.36,Python,2,Placed,8.8
+S121,CSE,6.19,Power BI,0,Not Placed,0
+S122,AI&DS,8.91,Cloud,1,Placed,10.9
+S123,CSE,7.03,Machine Learning,2,Placed,8.3
+S124,AI&DS,6.05,Cloud,2,Placed,7.5
+S125,CSE,9.5,SQL,0,Placed,7.6
+S126,IT,9.02,Cloud,0,Placed,11.3
+S127,CSE,9.11,Python,3,Placed,9.3
+S128,IT,9.1,Cloud,2,Placed,5.9
+S129,CSE,6.84,Machine Learning,1,Placed,5.9
+S130,IT,6.49,Python,3,Placed,10.1
+S131,IT,6.07,Java,3,Not Placed,0
+S132,AI&DS,6.12,Machine Learning,0,Not Placed,0
+S133,IT,6.16,Power BI,0,Not Placed,0
+S134,IT,9.5,SQL,1,Placed,6.3
+S135,CSE,6.55,Machine Learning,2,Placed,6.3
+S136,IT,9.25,Machine Learning,1,Placed,3.8
+S137,IT,8.01,Machine Learning,1,Placed,4.7
+S138,ECE,9.7,Python,1,Placed,10.7
+S139,CSE,7.39,Cloud,1,Placed,11.6
+S140,IT,9.17,Java,3,Placed,5.2
+S141,ECE,8.89,Power BI,0,Placed,7.8
+S142,AI&DS,8.9,Machine Learning,2,Placed,3.6
+S143,ECE,7.88,Java,2,Placed,9.7
+S144,IT,6.86,Java,2,Placed,7.0
+S145,ECE,9.4,Java,2,Placed,12.0
+S146,IT,8.55,Java,3,Placed,9.2
+S147,CSE,6.54,Java,0,Not Placed,0
+S148,ECE,6.25,SQL,2,Placed,10.6
+S149,AI&DS,6.47,Java,3,Placed,9.5
+S150,ECE,8.87,Machine Learning,3,Placed,9.1
+S151,IT,9.75,Cloud,2,Placed,7.2
+S152,IT,6.95,Java,1,Placed,4.4
+S153,ECE,8.8,Python,3,Placed,11.8
+S154,IT,8.3,Power BI,1,Placed,8.7
+S155,ECE,8.51,Cloud,3,Placed,5.0
+S156,IT,7.86,Power BI,2,Placed,8.0
+S157,ECE,9.62,Python,3,Placed,4.2
+S158,AI&DS,7.2,Java,3,Placed,3.5
+S159,ECE,9.36,SQL,3,Placed,5.9
+S160,ECE,7.85,Python,3,Placed,9.2
+S161,ECE,7.81,SQL,0,Placed,7.6
+S162,IT,8.34,Power BI,2,Placed,3.4
+S163,AI&DS,6.49,Power BI,2,Placed,8.3
+S164,IT,7.45,Java,2,Placed,6.8
+S165,IT,8.51,SQL,1,Placed,8.4
+S166,IT,9.3,Python,2,Placed,7.9
+S167,IT,7.75,Java,3,Placed,9.3
+S168,ECE,9.75,Java,3,Placed,4.1
+S169,AI&DS,6.38,Machine Learning,1,Not Placed,0
+S170,IT,6.63,Power BI,2,Placed,5.0
+S171,ECE,9.19,Cloud,1,Placed,3.6
+S172,AI&DS,9.06,Cloud,0,Placed,8.3
+S173,IT,7.04,Cloud,3,Placed,6.3
+S174,CSE,8.48,Power BI,2,Placed,8.0
+S175,IT,7.57,Power BI,3,Placed,8.0
+S176,ECE,8.39,Cloud,1,Placed,5.1
+S177,IT,7.02,Machine Learning,3,Placed,9.6
+S178,AI&DS,7.98,Power BI,3,Placed,4.5
+S179,CSE,9.21,Java,2,Placed,11.2
+S180,CSE,9.21,Power BI,2,Placed,5.5
+S181,AI&DS,7.54,Python,1,Placed,5.4
+S182,CSE,7.76,Cloud,3,Placed,11.2
+S183,AI&DS,6.61,SQL,0,Not Placed,0
+S184,IT,8.5,SQL,0,Placed,7.5
+S185,ECE,6.21,Python,2,Placed,10.8
+S186,CSE,9.41,Machine Learning,0,Placed,10.6
+S187,AI&DS,6.9,Cloud,0,Not Placed,0
+S188,AI&DS,7.89,Python,1,Placed,10.0
+S189,ECE,7.25,Cloud,3,Placed,9.7
+S190,AI&DS,6.83,Python,1,Not Placed,0
+S191,AI&DS,7.67,Power BI,0,Not Placed,0
+S192,CSE,8.66,Python,2,Placed,7.4
+S193,AI&DS,9.66,SQL,2,Placed,6.4
+S194,IT,6.08,Cloud,0,Not Placed,0
+S195,AI&DS,8.62,Machine Learning,1,Placed,6.6
+S196,ECE,9.43,Machine Learning,0,Placed,5.3
+S197,CSE,7.48,Java,2,Placed,11.4
+S198,ECE,7.13,SQL,3,Placed,10.9
+S199,ECE,9.0,Power BI,0,Placed,11.5
+S200,CSE,8.8,Power BI,3,Placed,10.4
+S201,AI&DS,8.65,Cloud,0,Placed,8.5
+S202,ECE,7.72,Python,0,Placed,4.8
+S203,AI&DS,9.01,SQL,0,Placed,8.7
+S204,CSE,8.19,Python,1,Placed,9.5
+S205,ECE,9.22,Machine Learning,3,Placed,6.0
+S206,AI&DS,9.32,SQL,2,Placed,8.4
+S207,ECE,9.04,SQL,0,Placed,4.8
+S208,CSE,9.59,Cloud,1,Placed,3.4
+S209,IT,9.45,Java,1,Placed,10.7
+S210,CSE,7.52,Java,2,Placed,11.6
+S211,ECE,9.6,Python,0,Placed,7.0
+S212,AI&DS,9.14,Java,0,Placed,5.0
+S213,CSE,7.09,Java,3,Placed,10.7
+S214,CSE,9.78,Power BI,1,Placed,6.8
+S215,CSE,6.11,Power BI,1,Not Placed,0
+S216,AI&DS,7.4,Machine Learning,3,Placed,7.3
+S217,AI&DS,9.7,Java,1,Placed,9.4
+S218,CSE,6.28,Cloud,0,Not Placed,0
+S219,ECE,7.79,Power BI,0,Not Placed,0
+S220,IT,7.15,Java,2,Not Placed,0
+S221,ECE,8.21,Power BI,1,Placed,11.4
+S222,IT,6.5,Power BI,3,Placed,4.2
+S223,AI&DS,9.72,Java,2,Placed,11.4
+S224,CSE,9.43,Power BI,2,Placed,7.0
+S225,ECE,7.2,Java,1,Placed,11.3
+S226,IT,6.2,SQL,0,Not Placed,0
+S227,ECE,7.79,SQL,3,Placed,12.0
+S228,CSE,6.16,Power BI,3,Placed,4.2
+S229,CSE,6.47,Python,1,Placed,4.8
+S230,CSE,8.85,Power BI,1,Placed,11.8
+S231,AI&DS,7.58,Python,1,Placed,9.2
+S232,IT,6.1,Machine Learning,0,Not Placed,0
+S233,ECE,9.18,SQL,0,Placed,10.5
+S234,IT,7.73,Power BI,0,Not Placed,0
+S235,CSE,8.49,Java,2,Placed,12.0
+S236,IT,6.8,Python,2,Placed,3.7
+S237,CSE,8.08,Cloud,3,Placed,5.4
+S238,ECE,9.67,Java,0,Placed,5.0
+S239,ECE,8.96,Power BI,1,Placed,7.5
+S240,AI&DS,8.8,Power BI,1,Placed,4.0

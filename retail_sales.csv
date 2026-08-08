@@ -1,0 +1,501 @@
+OrderID,OrderDate,CustomerID,ProductID,ProductName,Category,City,State,Region,Quantity,UnitPrice,Discount,Revenue,Profit,PaymentMode
+O0001,2026-06-13,C027,P001,Laptop,Electronics,Chennai,Tamil Nadu,South,3,52000,0,156000,23567.16,UPI
+O0002,2026-06-01,C130,P001,Laptop,Electronics,Delhi,Delhi,North,1,52000,0,52000,7865.23,UPI
+O0003,2026-05-24,C072,P009,Water Bottle,Accessories,Hyderabad,Telangana,South,4,900,0,3600,1195.31,UPI
+O0004,2026-07-14,C087,P007,Smart Watch,Electronics,Bengaluru,Karnataka,South,3,6500,0.05,18525.0,4516.04,UPI
+O0005,2026-01-24,C012,P002,Smartphone,Electronics,Delhi,Delhi,North,3,26000,0.05,74100.0,11548.56,COD
+O0006,2026-05-18,C159,P007,Smart Watch,Electronics,Chennai,Tamil Nadu,South,1,6500,0.15,5525.0,1316.46,NetBanking
+O0007,2026-05-28,C021,P002,Smartphone,Electronics,Hyderabad,Telangana,South,1,26000,0,26000,3876.01,Card
+O0008,2026-01-26,C091,P005,Study Desk,Furniture,Delhi,Delhi,North,4,11000,0.05,41800.0,8088.04,Card
+O0009,2026-06-21,C042,P002,Smartphone,Electronics,Mumbai,Maharashtra,West,2,26000,0.15,44200.0,6666.9,COD
+O0010,2026-04-08,C015,P009,Water Bottle,Accessories,Mumbai,Maharashtra,West,2,900,0.05,1710.0,540.85,Card
+O0011,2026-07-30,C146,P006,Backpack,Accessories,Coimbatore,Tamil Nadu,South,4,1800,0.05,6840.0,2170.69,NetBanking
+O0012,2026-02-24,C064,P007,Smart Watch,Electronics,Jaipur,Rajasthan,North,4,6500,0,26000,6224.52,NetBanking
+O0013,2026-07-11,C036,P007,Smart Watch,Electronics,Bhubaneswar,Odisha,East,4,6500,0.05,24700.0,5958.31,COD
+O0014,2026-01-24,C109,P002,Smartphone,Electronics,Coimbatore,Tamil Nadu,South,2,26000,0,52000,7712.47,UPI
+O0015,2026-04-09,C142,P010,Monitor,Electronics,Delhi,Delhi,North,4,14500,0.15,49300.0,8871.21,UPI
+O0016,2026-06-24,C112,P009,Water Bottle,Accessories,Chennai,Tamil Nadu,South,3,900,0.05,2565.0,886.3,Card
+O0017,2026-04-27,C077,P005,Study Desk,Furniture,Coimbatore,Tamil Nadu,South,2,11000,0.15,18700.0,3057.35,Card
+O0018,2026-02-09,C005,P003,Headphones,Electronics,Pune,Maharashtra,West,1,2800,0.15,2380.0,635.54,UPI
+O0019,2026-04-03,C021,P004,Office Chair,Furniture,Mumbai,Maharashtra,West,1,8500,0,8500,1571.48,UPI
+O0020,2026-07-07,C141,P002,Smartphone,Electronics,Jaipur,Rajasthan,North,2,26000,0,52000,7987.72,Card
+O0021,2026-03-09,C052,P010,Monitor,Electronics,Kolkata,West Bengal,East,4,14500,0,58000,8864.92,NetBanking
+O0022,2026-04-13,C017,P008,Keyboard,Electronics,Pune,Maharashtra,West,4,2200,0,8800,2552.74,NetBanking
+O0023,2026-01-06,C019,P009,Water Bottle,Accessories,Bhubaneswar,Odisha,East,2,900,0.15,1530.0,522.02,UPI
+O0024,2026-02-28,C072,P001,Laptop,Electronics,Chennai,Tamil Nadu,South,3,52000,0,156000,21751.67,COD
+O0025,2026-02-24,C105,P003,Headphones,Electronics,Kolkata,West Bengal,East,4,2800,0,11200,2784.49,Card
+O0026,2026-01-25,C014,P007,Smart Watch,Electronics,Chennai,Tamil Nadu,South,3,6500,0.1,17550.0,4098.91,UPI
+O0027,2026-01-16,C138,P006,Backpack,Accessories,Delhi,Delhi,North,1,1800,0,1800,562.21,COD
+O0028,2026-02-05,C020,P003,Headphones,Electronics,Delhi,Delhi,North,3,2800,0.1,7560.0,2041.26,COD
+O0029,2026-07-26,C024,P002,Smartphone,Electronics,Kolkata,West Bengal,East,1,26000,0.15,22100.0,3238.95,Card
+O0030,2026-02-12,C016,P008,Keyboard,Electronics,Delhi,Delhi,North,4,2200,0,8800,2335.64,Card
+O0031,2026-04-08,C143,P007,Smart Watch,Electronics,Coimbatore,Tamil Nadu,South,3,6500,0.1,17550.0,4187.26,COD
+O0032,2026-02-09,C139,P005,Study Desk,Furniture,Hyderabad,Telangana,South,2,11000,0,22000,3890.32,UPI
+O0033,2026-07-11,C136,P001,Laptop,Electronics,Pune,Maharashtra,West,1,52000,0.15,44200.0,6229.04,Card
+O0034,2026-01-15,C061,P002,Smartphone,Electronics,Kolkata,West Bengal,East,2,26000,0,52000,8122.33,COD
+O0035,2026-01-31,C150,P004,Office Chair,Furniture,Bhubaneswar,Odisha,East,1,8500,0.15,7225.0,1565.81,NetBanking
+O0036,2026-03-08,C077,P006,Backpack,Accessories,Hyderabad,Telangana,South,2,1800,0.05,3420.0,1040.26,COD
+O0037,2026-03-22,C026,P001,Laptop,Electronics,Chennai,Tamil Nadu,South,4,52000,0.15,176800.0,21226.93,UPI
+O0038,2026-05-18,C018,P009,Water Bottle,Accessories,Hyderabad,Telangana,South,3,900,0,2700,844.21,Card
+O0039,2026-04-05,C157,P003,Headphones,Electronics,Mumbai,Maharashtra,West,4,2800,0.15,9520.0,2397.69,UPI
+O0040,2026-06-20,C028,P005,Study Desk,Furniture,Kolkata,West Bengal,East,1,11000,0,11000,2083.63,Card
+O0041,2026-03-11,C068,P010,Monitor,Electronics,Mumbai,Maharashtra,West,2,14500,0.05,27550.0,5010.14,COD
+O0042,2026-03-06,C086,P002,Smartphone,Electronics,Coimbatore,Tamil Nadu,South,4,26000,0.05,98800.0,17609.77,Card
+O0043,2026-06-13,C144,P003,Headphones,Electronics,Mumbai,Maharashtra,West,4,2800,0.15,9520.0,2396.88,UPI
+O0044,2026-01-29,C038,P003,Headphones,Electronics,Chennai,Tamil Nadu,South,1,2800,0.05,2660.0,682.82,COD
+O0045,2026-02-02,C054,P005,Study Desk,Furniture,Coimbatore,Tamil Nadu,South,3,11000,0,33000,5413.42,Card
+O0046,2026-06-20,C061,P006,Backpack,Accessories,Chennai,Tamil Nadu,South,4,1800,0.15,6120.0,1774.93,Card
+O0047,2026-07-24,C086,P007,Smart Watch,Electronics,Bengaluru,Karnataka,South,1,6500,0,6500,1433.49,COD
+O0048,2026-07-25,C010,P005,Study Desk,Furniture,Hyderabad,Telangana,South,2,11000,0,22000,4063.36,COD
+O0049,2026-02-26,C059,P008,Keyboard,Electronics,Hyderabad,Telangana,South,3,2200,0.05,6270.0,1675.21,Card
+O0050,2026-01-07,C072,P007,Smart Watch,Electronics,Hyderabad,Telangana,South,3,6500,0.05,18525.0,3990.76,NetBanking
+O0051,2026-06-14,C067,P007,Smart Watch,Electronics,Kolkata,West Bengal,East,3,6500,0,19500,4785.03,Card
+O0052,2026-05-29,C081,P001,Laptop,Electronics,Mumbai,Maharashtra,West,1,52000,0.15,44200.0,6303.69,COD
+O0053,2026-06-05,C012,P002,Smartphone,Electronics,Kolkata,West Bengal,East,4,26000,0.15,88400.0,15239.88,COD
+O0054,2026-01-01,C085,P009,Water Bottle,Accessories,Kolkata,West Bengal,East,2,900,0.05,1710.0,569.0,NetBanking
+O0055,2026-06-19,C076,P005,Study Desk,Furniture,Chennai,Tamil Nadu,South,3,11000,0.1,29700.0,5552.49,Card
+O0056,2026-02-19,C104,P007,Smart Watch,Electronics,Delhi,Delhi,North,2,6500,0.15,11050.0,2510.96,UPI
+O0057,2026-03-19,C083,P004,Office Chair,Furniture,Mumbai,Maharashtra,West,4,8500,0.15,28900.0,5656.7,COD
+O0058,2026-04-24,C073,P004,Office Chair,Furniture,Jaipur,Rajasthan,North,4,8500,0,34000,6583.96,NetBanking
+O0059,2026-01-24,C012,P005,Study Desk,Furniture,Hyderabad,Telangana,South,2,11000,0,22000,4270.33,Card
+O0060,2026-05-02,C148,P002,Smartphone,Electronics,Bhubaneswar,Odisha,East,4,26000,0.1,93600.0,13530.3,Card
+O0061,2026-07-03,C002,P008,Keyboard,Electronics,Delhi,Delhi,North,4,2200,0,8800,2588.05,UPI
+O0062,2026-07-19,C143,P004,Office Chair,Furniture,Delhi,Delhi,North,2,8500,0.15,14450.0,2910.49,Card
+O0063,2026-02-01,C153,P003,Headphones,Electronics,Jaipur,Rajasthan,North,4,2800,0.15,9520.0,2289.41,NetBanking
+O0064,2026-07-13,C041,P010,Monitor,Electronics,Jaipur,Rajasthan,North,4,14500,0.15,49300.0,8487.66,COD
+O0065,2026-04-26,C062,P004,Office Chair,Furniture,Mumbai,Maharashtra,West,3,8500,0.15,21675.0,4348.35,NetBanking
+O0066,2026-04-23,C139,P005,Study Desk,Furniture,Chennai,Tamil Nadu,South,2,11000,0.05,20900.0,3899.23,UPI
+O0067,2026-02-05,C017,P004,Office Chair,Furniture,Bengaluru,Karnataka,South,4,8500,0,34000,6519.27,COD
+O0068,2026-04-15,C108,P009,Water Bottle,Accessories,Pune,Maharashtra,West,4,900,0.1,3240.0,1125.93,COD
+O0069,2026-07-17,C091,P001,Laptop,Electronics,Bhubaneswar,Odisha,East,4,52000,0.1,187200.0,29907.85,NetBanking
+O0070,2026-07-12,C112,P007,Smart Watch,Electronics,Delhi,Delhi,North,2,6500,0.1,11700.0,2822.31,COD
+O0071,2026-01-08,C033,P006,Backpack,Accessories,Delhi,Delhi,North,4,1800,0,7200,2061.93,UPI
+O0072,2026-04-11,C035,P010,Monitor,Electronics,Bhubaneswar,Odisha,East,1,14500,0,14500,2382.21,COD
+O0073,2026-02-16,C084,P005,Study Desk,Furniture,Coimbatore,Tamil Nadu,South,4,11000,0.05,41800.0,8006.1,NetBanking
+O0074,2026-07-14,C121,P005,Study Desk,Furniture,Delhi,Delhi,North,4,11000,0.05,41800.0,6964.03,UPI
+O0075,2026-07-11,C011,P001,Laptop,Electronics,Kolkata,West Bengal,East,3,52000,0,156000,20903.1,UPI
+O0076,2026-03-05,C030,P001,Laptop,Electronics,Hyderabad,Telangana,South,2,52000,0,104000,16114.92,Card
+O0077,2026-04-30,C030,P006,Backpack,Accessories,Mumbai,Maharashtra,West,2,1800,0.15,3060.0,904.87,Card
+O0078,2026-03-21,C097,P010,Monitor,Electronics,Chennai,Tamil Nadu,South,1,14500,0.05,13775.0,2299.99,COD
+O0079,2026-07-03,C078,P002,Smartphone,Electronics,Hyderabad,Telangana,South,2,26000,0,52000,7909.84,UPI
+O0080,2026-07-23,C095,P001,Laptop,Electronics,Bhubaneswar,Odisha,East,3,52000,0.15,132600.0,18943.88,UPI
+O0081,2026-05-10,C093,P001,Laptop,Electronics,Pune,Maharashtra,West,4,52000,0.1,187200.0,29161.72,COD
+O0082,2026-07-01,C070,P007,Smart Watch,Electronics,Bengaluru,Karnataka,South,2,6500,0.15,11050.0,2335.76,COD
+O0083,2026-04-30,C023,P010,Monitor,Electronics,Delhi,Delhi,North,3,14500,0.05,41325.0,6443.87,NetBanking
+O0084,2026-04-26,C084,P008,Keyboard,Electronics,Hyderabad,Telangana,South,4,2200,0.05,8360.0,2498.4,Card
+O0085,2026-05-05,C153,P006,Backpack,Accessories,Hyderabad,Telangana,South,3,1800,0.05,5130.0,1584.21,NetBanking
+O0086,2026-05-23,C105,P009,Water Bottle,Accessories,Coimbatore,Tamil Nadu,South,2,900,0,1800,612.62,COD
+O0087,2026-05-23,C024,P008,Keyboard,Electronics,Hyderabad,Telangana,South,4,2200,0.1,7920.0,2124.8,NetBanking
+O0088,2026-02-26,C142,P004,Office Chair,Furniture,Delhi,Delhi,North,3,8500,0.15,21675.0,4448.56,NetBanking
+O0089,2026-04-19,C065,P006,Backpack,Accessories,Kolkata,West Bengal,East,3,1800,0.1,4860.0,1502.53,Card
+O0090,2026-01-31,C048,P006,Backpack,Accessories,Hyderabad,Telangana,South,1,1800,0.15,1530.0,431.41,Card
+O0091,2026-02-25,C076,P005,Study Desk,Furniture,Jaipur,Rajasthan,North,3,11000,0,33000,5500.93,Card
+O0092,2026-04-03,C012,P005,Study Desk,Furniture,Bengaluru,Karnataka,South,1,11000,0.15,9350.0,1822.66,UPI
+O0093,2026-05-22,C147,P003,Headphones,Electronics,Mumbai,Maharashtra,West,4,2800,0,11200,2745.02,NetBanking
+O0094,2026-05-01,C065,P008,Keyboard,Electronics,Jaipur,Rajasthan,North,3,2200,0,6600,1725.11,COD
+O0095,2026-01-30,C014,P007,Smart Watch,Electronics,Chennai,Tamil Nadu,South,4,6500,0,26000,5899.9,Card
+O0096,2026-02-08,C107,P005,Study Desk,Furniture,Bhubaneswar,Odisha,East,1,11000,0,11000,2147.88,Card
+O0097,2026-07-18,C151,P007,Smart Watch,Electronics,Kolkata,West Bengal,East,4,6500,0.1,23400.0,5571.68,COD
+O0098,2026-03-20,C026,P010,Monitor,Electronics,Bhubaneswar,Odisha,East,1,14500,0.15,12325.0,1868.42,Card
+O0099,2026-06-10,C142,P005,Study Desk,Furniture,Hyderabad,Telangana,South,1,11000,0,11000,2094.46,UPI
+O0100,2026-02-10,C009,P007,Smart Watch,Electronics,Coimbatore,Tamil Nadu,South,4,6500,0.15,22100.0,5109.6,Card
+O0101,2026-03-15,C151,P008,Keyboard,Electronics,Mumbai,Maharashtra,West,1,2200,0,2200,578.7,Card
+O0102,2026-04-19,C037,P009,Water Bottle,Accessories,Chennai,Tamil Nadu,South,2,900,0,1800,564.59,UPI
+O0103,2026-01-16,C078,P005,Study Desk,Furniture,Bengaluru,Karnataka,South,3,11000,0.1,29700.0,5792.27,COD
+O0104,2026-03-11,C011,P009,Water Bottle,Accessories,Kolkata,West Bengal,East,4,900,0.1,3240.0,1123.57,COD
+O0105,2026-07-08,C148,P010,Monitor,Electronics,Pune,Maharashtra,West,3,14500,0,43500,8106.09,UPI
+O0106,2026-07-15,C114,P010,Monitor,Electronics,Mumbai,Maharashtra,West,1,14500,0,14500,2482.11,NetBanking
+O0107,2026-02-16,C105,P007,Smart Watch,Electronics,Bhubaneswar,Odisha,East,4,6500,0,26000,6011.19,NetBanking
+O0108,2026-03-24,C074,P003,Headphones,Electronics,Chennai,Tamil Nadu,South,3,2800,0.1,7560.0,1907.03,COD
+O0109,2026-07-28,C083,P001,Laptop,Electronics,Kolkata,West Bengal,East,4,52000,0,208000,30663.22,UPI
+O0110,2026-07-17,C014,P009,Water Bottle,Accessories,Delhi,Delhi,North,1,900,0.15,765.0,253.61,Card
+O0111,2026-05-13,C053,P010,Monitor,Electronics,Pune,Maharashtra,West,4,14500,0.1,52200.0,8331.14,NetBanking
+O0112,2026-05-21,C156,P005,Study Desk,Furniture,Bengaluru,Karnataka,South,4,11000,0.1,39600.0,7727.66,Card
+O0113,2026-07-01,C058,P005,Study Desk,Furniture,Bengaluru,Karnataka,South,1,11000,0.15,9350.0,1717.41,UPI
+O0114,2026-04-29,C070,P003,Headphones,Electronics,Chennai,Tamil Nadu,South,4,2800,0.05,10640.0,2762.62,COD
+O0115,2026-05-04,C049,P004,Office Chair,Furniture,Jaipur,Rajasthan,North,4,8500,0.15,28900.0,6190.79,Card
+O0116,2026-01-18,C001,P007,Smart Watch,Electronics,Mumbai,Maharashtra,West,3,6500,0.15,16575.0,3966.61,NetBanking
+O0117,2026-07-05,C124,P010,Monitor,Electronics,Mumbai,Maharashtra,West,4,14500,0,58000,9984.01,NetBanking
+O0118,2026-03-27,C049,P009,Water Bottle,Accessories,Kolkata,West Bengal,East,4,900,0.1,3240.0,1013.1,Card
+O0119,2026-05-27,C122,P004,Office Chair,Furniture,Delhi,Delhi,North,4,8500,0,34000,7047.28,COD
+O0120,2026-04-09,C152,P008,Keyboard,Electronics,Bengaluru,Karnataka,South,1,2200,0,2200,615.8,NetBanking
+O0121,2026-01-26,C105,P002,Smartphone,Electronics,Jaipur,Rajasthan,North,4,26000,0,104000,15714.63,Card
+O0122,2026-01-20,C021,P005,Study Desk,Furniture,Jaipur,Rajasthan,North,3,11000,0.15,28050.0,4832.79,NetBanking
+O0123,2026-06-22,C010,P007,Smart Watch,Electronics,Kolkata,West Bengal,East,3,6500,0.1,17550.0,3775.09,UPI
+O0124,2026-03-02,C026,P004,Office Chair,Furniture,Mumbai,Maharashtra,West,1,8500,0.1,7650.0,1383.63,COD
+O0125,2026-02-12,C076,P001,Laptop,Electronics,Mumbai,Maharashtra,West,1,52000,0.05,49400.0,6330.82,NetBanking
+O0126,2026-04-06,C047,P003,Headphones,Electronics,Delhi,Delhi,North,2,2800,0.15,4760.0,1254.35,Card
+O0127,2026-02-14,C128,P010,Monitor,Electronics,Chennai,Tamil Nadu,South,4,14500,0.15,49300.0,8019.86,Card
+O0128,2026-03-01,C120,P005,Study Desk,Furniture,Jaipur,Rajasthan,North,4,11000,0.05,41800.0,7245.04,NetBanking
+O0129,2026-06-23,C151,P003,Headphones,Electronics,Kolkata,West Bengal,East,1,2800,0.1,2520.0,610.32,NetBanking
+O0130,2026-06-13,C099,P005,Study Desk,Furniture,Delhi,Delhi,North,4,11000,0.05,41800.0,8026.91,COD
+O0131,2026-01-28,C076,P007,Smart Watch,Electronics,Hyderabad,Telangana,South,3,6500,0.15,16575.0,3947.59,UPI
+O0132,2026-06-18,C013,P005,Study Desk,Furniture,Delhi,Delhi,North,1,11000,0.15,9350.0,1546.46,COD
+O0133,2026-03-15,C159,P010,Monitor,Electronics,Hyderabad,Telangana,South,3,14500,0,43500,7157.28,NetBanking
+O0134,2026-06-23,C009,P002,Smartphone,Electronics,Bengaluru,Karnataka,South,1,26000,0.05,24700.0,3666.85,NetBanking
+O0135,2026-07-07,C045,P002,Smartphone,Electronics,Bengaluru,Karnataka,South,3,26000,0.05,74100.0,11122.47,Card
+O0136,2026-02-03,C124,P006,Backpack,Accessories,Kolkata,West Bengal,East,3,1800,0,5400,1672.49,NetBanking
+O0137,2026-07-11,C058,P002,Smartphone,Electronics,Pune,Maharashtra,West,4,26000,0,104000,18134.45,COD
+O0138,2026-07-25,C138,P006,Backpack,Accessories,Kolkata,West Bengal,East,1,1800,0.1,1620.0,517.5,UPI
+O0139,2026-04-27,C060,P005,Study Desk,Furniture,Pune,Maharashtra,West,4,11000,0.05,41800.0,8178.85,COD
+O0140,2026-01-07,C017,P009,Water Bottle,Accessories,Bhubaneswar,Odisha,East,3,900,0.15,2295.0,782.93,COD
+O0141,2026-06-29,C010,P007,Smart Watch,Electronics,Mumbai,Maharashtra,West,1,6500,0,6500,1613.21,NetBanking
+O0142,2026-05-07,C117,P002,Smartphone,Electronics,Chennai,Tamil Nadu,South,2,26000,0.15,44200.0,7716.15,NetBanking
+O0143,2026-06-21,C126,P007,Smart Watch,Electronics,Kolkata,West Bengal,East,2,6500,0.1,11700.0,2618.5,COD
+O0144,2026-03-13,C061,P006,Backpack,Accessories,Coimbatore,Tamil Nadu,South,2,1800,0.1,3240.0,979.17,NetBanking
+O0145,2026-01-26,C049,P009,Water Bottle,Accessories,Pune,Maharashtra,West,3,900,0,2700,902.0,UPI
+O0146,2026-07-30,C013,P002,Smartphone,Electronics,Jaipur,Rajasthan,North,2,26000,0.15,44200.0,6239.11,NetBanking
+O0147,2026-03-04,C142,P010,Monitor,Electronics,Bengaluru,Karnataka,South,2,14500,0,29000,4547.41,Card
+O0148,2026-05-31,C153,P004,Office Chair,Furniture,Hyderabad,Telangana,South,3,8500,0,25500,4805.58,UPI
+O0149,2026-03-12,C007,P003,Headphones,Electronics,Bengaluru,Karnataka,South,3,2800,0,8400,2315.06,Card
+O0150,2026-01-04,C014,P004,Office Chair,Furniture,Pune,Maharashtra,West,3,8500,0,25500,5432.27,Card
+O0151,2026-07-09,C093,P009,Water Bottle,Accessories,Delhi,Delhi,North,1,900,0,900,297.86,UPI
+O0152,2026-04-26,C008,P004,Office Chair,Furniture,Kolkata,West Bengal,East,1,8500,0.15,7225.0,1502.33,UPI
+O0153,2026-05-03,C114,P007,Smart Watch,Electronics,Delhi,Delhi,North,1,6500,0.1,5850.0,1295.8,UPI
+O0154,2026-01-21,C160,P010,Monitor,Electronics,Pune,Maharashtra,West,2,14500,0,29000,5363.62,NetBanking
+O0155,2026-04-08,C111,P009,Water Bottle,Accessories,Bhubaneswar,Odisha,East,3,900,0.1,2430.0,801.36,UPI
+O0156,2026-07-23,C059,P009,Water Bottle,Accessories,Chennai,Tamil Nadu,South,2,900,0.1,1620.0,537.74,COD
+O0157,2026-03-28,C081,P007,Smart Watch,Electronics,Jaipur,Rajasthan,North,4,6500,0,26000,6174.95,NetBanking
+O0158,2026-04-06,C024,P008,Keyboard,Electronics,Bengaluru,Karnataka,South,1,2200,0,2200,586.8,COD
+O0159,2026-01-25,C144,P003,Headphones,Electronics,Pune,Maharashtra,West,1,2800,0.15,2380.0,575.33,NetBanking
+O0160,2026-06-21,C014,P007,Smart Watch,Electronics,Chennai,Tamil Nadu,South,3,6500,0.1,17550.0,3778.1,NetBanking
+O0161,2026-06-03,C040,P006,Backpack,Accessories,Mumbai,Maharashtra,West,1,1800,0.15,1530.0,458.55,COD
+O0162,2026-02-27,C147,P006,Backpack,Accessories,Chennai,Tamil Nadu,South,3,1800,0,5400,1563.28,Card
+O0163,2026-07-26,C069,P009,Water Bottle,Accessories,Delhi,Delhi,North,1,900,0.15,765.0,239.32,UPI
+O0164,2026-02-16,C037,P005,Study Desk,Furniture,Mumbai,Maharashtra,West,3,11000,0.05,31350.0,6262.34,COD
+O0165,2026-01-18,C108,P001,Laptop,Electronics,Bengaluru,Karnataka,South,1,52000,0.15,44200.0,6691.65,COD
+O0166,2026-03-29,C146,P006,Backpack,Accessories,Bengaluru,Karnataka,South,3,1800,0.05,5130.0,1482.19,UPI
+O0167,2026-01-14,C109,P003,Headphones,Electronics,Bengaluru,Karnataka,South,1,2800,0,2800,753.52,COD
+O0168,2026-06-05,C030,P007,Smart Watch,Electronics,Jaipur,Rajasthan,North,3,6500,0,19500,4286.14,NetBanking
+O0169,2026-04-21,C012,P005,Study Desk,Furniture,Chennai,Tamil Nadu,South,4,11000,0.15,37400.0,6481.97,Card
+O0170,2026-04-12,C055,P001,Laptop,Electronics,Bhubaneswar,Odisha,East,1,52000,0,52000,7693.05,Card
+O0171,2026-07-15,C111,P005,Study Desk,Furniture,Mumbai,Maharashtra,West,3,11000,0,33000,6589.8,Card
+O0172,2026-02-03,C091,P009,Water Bottle,Accessories,Delhi,Delhi,North,2,900,0.15,1530.0,501.31,UPI
+O0173,2026-04-12,C081,P007,Smart Watch,Electronics,Coimbatore,Tamil Nadu,South,1,6500,0.1,5850.0,1246.95,COD
+O0174,2026-05-27,C084,P007,Smart Watch,Electronics,Delhi,Delhi,North,3,6500,0,19500,4559.07,Card
+O0175,2026-07-25,C028,P008,Keyboard,Electronics,Bhubaneswar,Odisha,East,3,2200,0,6600,1864.71,Card
+O0176,2026-04-22,C087,P007,Smart Watch,Electronics,Bhubaneswar,Odisha,East,1,6500,0.1,5850.0,1258.8,Card
+O0177,2026-03-27,C090,P002,Smartphone,Electronics,Bengaluru,Karnataka,South,1,26000,0.15,22100.0,3527.2,NetBanking
+O0178,2026-07-06,C045,P004,Office Chair,Furniture,Bengaluru,Karnataka,South,1,8500,0,8500,1782.97,Card
+O0179,2026-07-14,C149,P003,Headphones,Electronics,Chennai,Tamil Nadu,South,4,2800,0.1,10080.0,2518.21,COD
+O0180,2026-06-24,C018,P010,Monitor,Electronics,Bhubaneswar,Odisha,East,3,14500,0.05,41325.0,7602.22,COD
+O0181,2026-04-24,C080,P005,Study Desk,Furniture,Mumbai,Maharashtra,West,1,11000,0.05,10450.0,1877.93,COD
+O0182,2026-04-26,C024,P001,Laptop,Electronics,Coimbatore,Tamil Nadu,South,3,52000,0.05,148200.0,23257.14,COD
+O0183,2026-04-29,C147,P009,Water Bottle,Accessories,Bhubaneswar,Odisha,East,1,900,0.1,810.0,254.05,Card
+O0184,2026-03-24,C088,P008,Keyboard,Electronics,Bhubaneswar,Odisha,East,2,2200,0,4400,1240.71,UPI
+O0185,2026-05-10,C135,P001,Laptop,Electronics,Bengaluru,Karnataka,South,2,52000,0.1,93600.0,11265.75,Card
+O0186,2026-04-04,C154,P005,Study Desk,Furniture,Pune,Maharashtra,West,4,11000,0.1,39600.0,6693.25,UPI
+O0187,2026-07-22,C099,P002,Smartphone,Electronics,Pune,Maharashtra,West,3,26000,0,78000,12299.15,NetBanking
+O0188,2026-03-06,C037,P003,Headphones,Electronics,Bhubaneswar,Odisha,East,3,2800,0,8400,2156.2,NetBanking
+O0189,2026-03-21,C085,P003,Headphones,Electronics,Delhi,Delhi,North,1,2800,0.05,2660.0,685.33,Card
+O0190,2026-06-21,C093,P002,Smartphone,Electronics,Kolkata,West Bengal,East,4,26000,0.15,88400.0,14632.58,NetBanking
+O0191,2026-02-16,C036,P006,Backpack,Accessories,Hyderabad,Telangana,South,4,1800,0,7200,2238.76,Card
+O0192,2026-01-20,C159,P002,Smartphone,Electronics,Mumbai,Maharashtra,West,1,26000,0.05,24700.0,3580.12,Card
+O0193,2026-06-02,C160,P003,Headphones,Electronics,Delhi,Delhi,North,2,2800,0,5600,1381.78,Card
+O0194,2026-07-04,C061,P001,Laptop,Electronics,Jaipur,Rajasthan,North,4,52000,0.05,197600.0,26270.03,COD
+O0195,2026-06-06,C121,P008,Keyboard,Electronics,Mumbai,Maharashtra,West,2,2200,0.15,3740.0,1086.22,Card
+O0196,2026-04-05,C129,P008,Keyboard,Electronics,Bhubaneswar,Odisha,East,4,2200,0.05,8360.0,2247.8,COD
+O0197,2026-02-11,C124,P010,Monitor,Electronics,Hyderabad,Telangana,South,2,14500,0.05,27550.0,5177.0,NetBanking
+O0198,2026-05-22,C042,P009,Water Bottle,Accessories,Chennai,Tamil Nadu,South,1,900,0.05,855.0,296.38,NetBanking
+O0199,2026-04-26,C057,P003,Headphones,Electronics,Kolkata,West Bengal,East,4,2800,0,11200,2712.01,COD
+O0200,2026-03-31,C061,P007,Smart Watch,Electronics,Coimbatore,Tamil Nadu,South,1,6500,0.1,5850.0,1345.03,COD
+O0201,2026-01-21,C086,P004,Office Chair,Furniture,Pune,Maharashtra,West,1,8500,0.05,8075.0,1475.84,Card
+O0202,2026-02-05,C121,P005,Study Desk,Furniture,Coimbatore,Tamil Nadu,South,4,11000,0,44000,7464.44,COD
+O0203,2026-06-07,C039,P002,Smartphone,Electronics,Coimbatore,Tamil Nadu,South,1,26000,0.05,24700.0,4232.93,COD
+O0204,2026-01-29,C108,P004,Office Chair,Furniture,Mumbai,Maharashtra,West,3,8500,0,25500,5561.3,COD
+O0205,2026-01-17,C037,P008,Keyboard,Electronics,Chennai,Tamil Nadu,South,1,2200,0.15,1870.0,517.99,NetBanking
+O0206,2026-04-20,C048,P010,Monitor,Electronics,Coimbatore,Tamil Nadu,South,3,14500,0,43500,7272.05,UPI
+O0207,2026-05-15,C012,P002,Smartphone,Electronics,Pune,Maharashtra,West,1,26000,0.1,23400.0,3394.56,COD
+O0208,2026-04-06,C027,P001,Laptop,Electronics,Mumbai,Maharashtra,West,3,52000,0,156000,22808.43,NetBanking
+O0209,2026-02-04,C119,P006,Backpack,Accessories,Coimbatore,Tamil Nadu,South,3,1800,0,5400,1548.64,COD
+O0210,2026-06-11,C052,P003,Headphones,Electronics,Bengaluru,Karnataka,South,1,2800,0.1,2520.0,701.87,UPI
+O0211,2026-07-22,C140,P001,Laptop,Electronics,Hyderabad,Telangana,South,3,52000,0.05,148200.0,20656.81,COD
+O0212,2026-03-06,C013,P004,Office Chair,Furniture,Coimbatore,Tamil Nadu,South,3,8500,0.05,24225.0,4494.09,NetBanking
+O0213,2026-03-11,C099,P006,Backpack,Accessories,Chennai,Tamil Nadu,South,4,1800,0.1,6480.0,1880.93,NetBanking
+O0214,2026-02-17,C022,P008,Keyboard,Electronics,Jaipur,Rajasthan,North,3,2200,0.15,5610.0,1623.15,COD
+O0215,2026-01-21,C027,P010,Monitor,Electronics,Delhi,Delhi,North,2,14500,0.15,24650.0,4393.85,UPI
+O0216,2026-03-25,C043,P005,Study Desk,Furniture,Mumbai,Maharashtra,West,4,11000,0.15,37400.0,6406.38,COD
+O0217,2026-03-31,C071,P001,Laptop,Electronics,Jaipur,Rajasthan,North,3,52000,0.15,132600.0,15921.81,UPI
+O0218,2026-01-20,C156,P006,Backpack,Accessories,Delhi,Delhi,North,2,1800,0,3600,1131.44,COD
+O0219,2026-01-09,C146,P002,Smartphone,Electronics,Bengaluru,Karnataka,South,2,26000,0.05,49400.0,8176.39,UPI
+O0220,2026-06-04,C020,P008,Keyboard,Electronics,Bengaluru,Karnataka,South,3,2200,0.05,6270.0,1769.66,Card
+O0221,2026-05-16,C030,P007,Smart Watch,Electronics,Pune,Maharashtra,West,3,6500,0.05,18525.0,4446.29,UPI
+O0222,2026-07-08,C067,P008,Keyboard,Electronics,Bengaluru,Karnataka,South,4,2200,0.15,7480.0,2208.77,COD
+O0223,2026-02-24,C019,P005,Study Desk,Furniture,Bhubaneswar,Odisha,East,4,11000,0,44000,8584.16,COD
+O0224,2026-02-14,C141,P002,Smartphone,Electronics,Jaipur,Rajasthan,North,3,26000,0.05,74100.0,11234.92,NetBanking
+O0225,2026-03-18,C052,P003,Headphones,Electronics,Bengaluru,Karnataka,South,3,2800,0.15,7140.0,1935.16,Card
+O0226,2026-03-02,C120,P001,Laptop,Electronics,Jaipur,Rajasthan,North,3,52000,0.15,132600.0,18180.64,Card
+O0227,2026-06-06,C123,P002,Smartphone,Electronics,Chennai,Tamil Nadu,South,3,26000,0.1,70200.0,9829.14,COD
+O0228,2026-07-16,C019,P010,Monitor,Electronics,Delhi,Delhi,North,1,14500,0,14500,2191.02,COD
+O0229,2026-04-30,C047,P006,Backpack,Accessories,Kolkata,West Bengal,East,2,1800,0.15,3060.0,900.89,Card
+O0230,2026-04-21,C043,P001,Laptop,Electronics,Kolkata,West Bengal,East,1,52000,0.15,44200.0,6801.47,Card
+O0231,2026-03-24,C142,P006,Backpack,Accessories,Hyderabad,Telangana,South,3,1800,0,5400,1673.87,NetBanking
+O0232,2026-02-02,C152,P010,Monitor,Electronics,Mumbai,Maharashtra,West,1,14500,0.15,12325.0,2025.74,Card
+O0233,2026-02-13,C008,P010,Monitor,Electronics,Bhubaneswar,Odisha,East,3,14500,0.15,36975.0,6964.32,UPI
+O0234,2026-01-12,C008,P005,Study Desk,Furniture,Bhubaneswar,Odisha,East,2,11000,0.15,18700.0,3428.39,COD
+O0235,2026-06-10,C104,P005,Study Desk,Furniture,Kolkata,West Bengal,East,3,11000,0.1,29700.0,5649.09,NetBanking
+O0236,2026-04-27,C119,P001,Laptop,Electronics,Chennai,Tamil Nadu,South,2,52000,0.1,93600.0,13419.91,Card
+O0237,2026-03-29,C089,P003,Headphones,Electronics,Bhubaneswar,Odisha,East,3,2800,0.05,7980.0,2000.04,COD
+O0238,2026-02-03,C032,P009,Water Bottle,Accessories,Pune,Maharashtra,West,1,900,0.05,855.0,290.98,NetBanking
+O0239,2026-04-26,C099,P003,Headphones,Electronics,Hyderabad,Telangana,South,1,2800,0,2800,751.5,COD
+O0240,2026-03-05,C128,P006,Backpack,Accessories,Bengaluru,Karnataka,South,3,1800,0,5400,1563.17,COD
+O0241,2026-05-08,C130,P008,Keyboard,Electronics,Mumbai,Maharashtra,West,1,2200,0,2200,576.82,COD
+O0242,2026-03-03,C127,P010,Monitor,Electronics,Hyderabad,Telangana,South,3,14500,0,43500,8177.06,COD
+O0243,2026-03-15,C068,P001,Laptop,Electronics,Kolkata,West Bengal,East,1,52000,0.1,46800.0,7237.27,NetBanking
+O0244,2026-07-15,C144,P006,Backpack,Accessories,Delhi,Delhi,North,1,1800,0.1,1620.0,515.08,Card
+O0245,2026-04-03,C141,P005,Study Desk,Furniture,Kolkata,West Bengal,East,1,11000,0.1,9900.0,1780.31,NetBanking
+O0246,2026-06-09,C087,P002,Smartphone,Electronics,Bhubaneswar,Odisha,East,2,26000,0,52000,8540.68,NetBanking
+O0247,2026-07-13,C010,P004,Office Chair,Furniture,Bengaluru,Karnataka,South,4,8500,0.15,28900.0,6311.47,Card
+O0248,2026-07-02,C132,P008,Keyboard,Electronics,Pune,Maharashtra,West,4,2200,0,8800,2426.6,Card
+O0249,2026-03-25,C077,P006,Backpack,Accessories,Bhubaneswar,Odisha,East,2,1800,0.1,3240.0,908.42,NetBanking
+O0250,2026-05-10,C005,P009,Water Bottle,Accessories,Kolkata,West Bengal,East,4,900,0.15,3060.0,1034.31,NetBanking
+O0251,2026-03-26,C068,P007,Smart Watch,Electronics,Chennai,Tamil Nadu,South,3,6500,0,19500,4409.41,Card
+O0252,2026-07-04,C159,P010,Monitor,Electronics,Coimbatore,Tamil Nadu,South,4,14500,0,58000,9803.78,COD
+O0253,2026-02-07,C081,P001,Laptop,Electronics,Hyderabad,Telangana,South,1,52000,0,52000,8280.61,COD
+O0254,2026-02-08,C121,P004,Office Chair,Furniture,Delhi,Delhi,North,4,8500,0.15,28900.0,5462.13,UPI
+O0255,2026-06-30,C123,P009,Water Bottle,Accessories,Bengaluru,Karnataka,South,2,900,0.15,1530.0,515.61,COD
+O0256,2026-03-22,C068,P008,Keyboard,Electronics,Bengaluru,Karnataka,South,3,2200,0.15,5610.0,1603.5,COD
+O0257,2026-02-19,C077,P005,Study Desk,Furniture,Hyderabad,Telangana,South,3,11000,0,33000,5357.24,NetBanking
+O0258,2026-06-30,C071,P008,Keyboard,Electronics,Hyderabad,Telangana,South,3,2200,0.1,5940.0,1699.12,NetBanking
+O0259,2026-02-01,C038,P009,Water Bottle,Accessories,Bhubaneswar,Odisha,East,4,900,0.1,3240.0,1027.94,NetBanking
+O0260,2026-01-11,C123,P002,Smartphone,Electronics,Mumbai,Maharashtra,West,3,26000,0.1,70200.0,10794.03,Card
+O0261,2026-02-21,C151,P005,Study Desk,Furniture,Kolkata,West Bengal,East,3,11000,0,33000,6455.82,Card
+O0262,2026-03-04,C106,P009,Water Bottle,Accessories,Coimbatore,Tamil Nadu,South,2,900,0,1800,626.22,NetBanking
+O0263,2026-07-03,C041,P002,Smartphone,Electronics,Jaipur,Rajasthan,North,2,26000,0,52000,7353.8,COD
+O0264,2026-06-17,C016,P008,Keyboard,Electronics,Jaipur,Rajasthan,North,2,2200,0.05,4180.0,1200.3,UPI
+O0265,2026-06-16,C046,P004,Office Chair,Furniture,Bhubaneswar,Odisha,East,1,8500,0,8500,1727.92,UPI
+O0266,2026-04-12,C146,P003,Headphones,Electronics,Jaipur,Rajasthan,North,3,2800,0,8400,2348.89,UPI
+O0267,2026-03-27,C120,P008,Keyboard,Electronics,Mumbai,Maharashtra,West,4,2200,0,8800,2340.43,NetBanking
+O0268,2026-02-19,C048,P006,Backpack,Accessories,Chennai,Tamil Nadu,South,2,1800,0.1,3240.0,952.78,UPI
+O0269,2026-07-08,C104,P005,Study Desk,Furniture,Pune,Maharashtra,West,2,11000,0,22000,3862.36,COD
+O0270,2026-05-12,C036,P002,Smartphone,Electronics,Pune,Maharashtra,West,4,26000,0,104000,17951.31,COD
+O0271,2026-03-24,C069,P001,Laptop,Electronics,Hyderabad,Telangana,South,3,52000,0.1,140400.0,21141.31,NetBanking
+O0272,2026-03-19,C061,P010,Monitor,Electronics,Bhubaneswar,Odisha,East,1,14500,0.05,13775.0,2257.07,UPI
+O0273,2026-06-20,C129,P008,Keyboard,Electronics,Chennai,Tamil Nadu,South,3,2200,0,6600,1872.97,NetBanking
+O0274,2026-06-26,C035,P005,Study Desk,Furniture,Chennai,Tamil Nadu,South,3,11000,0.15,28050.0,5362.21,COD
+O0275,2026-02-09,C121,P010,Monitor,Electronics,Jaipur,Rajasthan,North,3,14500,0.1,39150.0,6339.26,Card
+O0276,2026-07-15,C093,P010,Monitor,Electronics,Hyderabad,Telangana,South,1,14500,0.15,12325.0,2121.5,UPI
+O0277,2026-05-25,C043,P001,Laptop,Electronics,Chennai,Tamil Nadu,South,2,52000,0.15,88400.0,12246.37,NetBanking
+O0278,2026-05-14,C131,P002,Smartphone,Electronics,Jaipur,Rajasthan,North,2,26000,0.15,44200.0,7091.75,COD
+O0279,2026-07-27,C145,P008,Keyboard,Electronics,Coimbatore,Tamil Nadu,South,2,2200,0.15,3740.0,1059.85,UPI
+O0280,2026-05-24,C001,P005,Study Desk,Furniture,Jaipur,Rajasthan,North,1,11000,0.1,9900.0,1879.23,Card
+O0281,2026-05-29,C139,P001,Laptop,Electronics,Chennai,Tamil Nadu,South,4,52000,0.05,197600.0,26080.16,UPI
+O0282,2026-01-18,C035,P001,Laptop,Electronics,Jaipur,Rajasthan,North,3,52000,0.1,140400.0,21453.22,COD
+O0283,2026-04-06,C139,P008,Keyboard,Electronics,Delhi,Delhi,North,4,2200,0.1,7920.0,2350.58,Card
+O0284,2026-06-17,C033,P002,Smartphone,Electronics,Pune,Maharashtra,West,2,26000,0.15,44200.0,7261.07,Card
+O0285,2026-01-01,C098,P005,Study Desk,Furniture,Coimbatore,Tamil Nadu,South,4,11000,0.15,37400.0,6845.5,Card
+O0286,2026-03-05,C029,P006,Backpack,Accessories,Jaipur,Rajasthan,North,2,1800,0.05,3420.0,1068.62,UPI
+O0287,2026-07-27,C026,P010,Monitor,Electronics,Delhi,Delhi,North,1,14500,0,14500,2635.47,UPI
+O0288,2026-04-25,C060,P001,Laptop,Electronics,Bhubaneswar,Odisha,East,2,52000,0,104000,14966.58,Card
+O0289,2026-07-13,C148,P003,Headphones,Electronics,Coimbatore,Tamil Nadu,South,3,2800,0,8400,2077.9,NetBanking
+O0290,2026-05-28,C134,P006,Backpack,Accessories,Bhubaneswar,Odisha,East,2,1800,0.05,3420.0,974.53,Card
+O0291,2026-04-16,C045,P005,Study Desk,Furniture,Mumbai,Maharashtra,West,1,11000,0.15,9350.0,1515.25,COD
+O0292,2026-05-23,C082,P001,Laptop,Electronics,Jaipur,Rajasthan,North,3,52000,0.1,140400.0,18050.92,COD
+O0293,2026-04-15,C122,P005,Study Desk,Furniture,Bengaluru,Karnataka,South,4,11000,0,44000,7472.23,Card
+O0294,2026-02-27,C107,P003,Headphones,Electronics,Mumbai,Maharashtra,West,4,2800,0,11200,2884.05,Card
+O0295,2026-04-10,C116,P005,Study Desk,Furniture,Hyderabad,Telangana,South,2,11000,0.05,20900.0,3639.35,NetBanking
+O0296,2026-01-24,C155,P004,Office Chair,Furniture,Kolkata,West Bengal,East,1,8500,0.05,8075.0,1654.67,UPI
+O0297,2026-01-19,C086,P010,Monitor,Electronics,Hyderabad,Telangana,South,2,14500,0.1,26100.0,4740.92,NetBanking
+O0298,2026-01-04,C155,P004,Office Chair,Furniture,Hyderabad,Telangana,South,1,8500,0.1,7650.0,1403.18,Card
+O0299,2026-04-12,C137,P009,Water Bottle,Accessories,Hyderabad,Telangana,South,3,900,0.05,2565.0,858.69,NetBanking
+O0300,2026-03-20,C121,P006,Backpack,Accessories,Mumbai,Maharashtra,West,4,1800,0.1,6480.0,2048.04,NetBanking
+O0301,2026-02-22,C057,P006,Backpack,Accessories,Pune,Maharashtra,West,4,1800,0,7200,2141.99,Card
+O0302,2026-01-05,C085,P009,Water Bottle,Accessories,Mumbai,Maharashtra,West,4,900,0.05,3420.0,1176.15,Card
+O0303,2026-04-08,C087,P004,Office Chair,Furniture,Bhubaneswar,Odisha,East,4,8500,0.15,28900.0,5601.27,NetBanking
+O0304,2026-07-15,C091,P008,Keyboard,Electronics,Jaipur,Rajasthan,North,4,2200,0,8800,2382.06,Card
+O0305,2026-02-05,C016,P008,Keyboard,Electronics,Kolkata,West Bengal,East,2,2200,0.15,3740.0,973.85,UPI
+O0306,2026-01-20,C060,P001,Laptop,Electronics,Coimbatore,Tamil Nadu,South,4,52000,0,208000,26270.03,UPI
+O0307,2026-07-01,C016,P001,Laptop,Electronics,Bengaluru,Karnataka,South,2,52000,0.15,88400.0,12531.55,COD
+O0308,2026-06-18,C004,P001,Laptop,Electronics,Jaipur,Rajasthan,North,1,52000,0.15,44200.0,6096.69,UPI
+O0309,2026-05-16,C111,P009,Water Bottle,Accessories,Mumbai,Maharashtra,West,3,900,0,2700,890.76,Card
+O0310,2026-01-28,C135,P009,Water Bottle,Accessories,Chennai,Tamil Nadu,South,2,900,0,1800,616.18,NetBanking
+O0311,2026-07-28,C104,P005,Study Desk,Furniture,Pune,Maharashtra,West,4,11000,0,44000,8143.43,COD
+O0312,2026-05-25,C009,P004,Office Chair,Furniture,Hyderabad,Telangana,South,3,8500,0,25500,4943.19,UPI
+O0313,2026-04-14,C044,P007,Smart Watch,Electronics,Delhi,Delhi,North,4,6500,0,26000,5837.78,UPI
+O0314,2026-05-08,C059,P006,Backpack,Accessories,Delhi,Delhi,North,1,1800,0.15,1530.0,433.35,Card
+O0315,2026-06-27,C072,P008,Keyboard,Electronics,Bhubaneswar,Odisha,East,3,2200,0,6600,1736.02,UPI
+O0316,2026-02-15,C102,P001,Laptop,Electronics,Pune,Maharashtra,West,2,52000,0.15,88400.0,13634.14,UPI
+O0317,2026-03-18,C100,P010,Monitor,Electronics,Bengaluru,Karnataka,South,2,14500,0.15,24650.0,3860.53,NetBanking
+O0318,2026-04-09,C060,P002,Smartphone,Electronics,Bengaluru,Karnataka,South,3,26000,0,78000,13735.22,UPI
+O0319,2026-03-29,C070,P010,Monitor,Electronics,Bhubaneswar,Odisha,East,4,14500,0.05,55100.0,10403.71,COD
+O0320,2026-05-06,C150,P006,Backpack,Accessories,Hyderabad,Telangana,South,4,1800,0.1,6480.0,2025.46,COD
+O0321,2026-01-22,C040,P005,Study Desk,Furniture,Bhubaneswar,Odisha,East,2,11000,0,22000,4327.81,COD
+O0322,2026-07-02,C002,P007,Smart Watch,Electronics,Bengaluru,Karnataka,South,3,6500,0.05,18525.0,4552.3,NetBanking
+O0323,2026-04-24,C111,P005,Study Desk,Furniture,Pune,Maharashtra,West,1,11000,0,11000,2161.59,COD
+O0324,2026-05-23,C091,P009,Water Bottle,Accessories,Kolkata,West Bengal,East,4,900,0,3600,1256.22,UPI
+O0325,2026-06-02,C100,P006,Backpack,Accessories,Bhubaneswar,Odisha,East,4,1800,0,7200,2219.95,UPI
+O0326,2026-07-05,C069,P004,Office Chair,Furniture,Kolkata,West Bengal,East,2,8500,0.1,15300.0,3262.26,NetBanking
+O0327,2026-03-10,C108,P003,Headphones,Electronics,Jaipur,Rajasthan,North,1,2800,0,2800,735.32,NetBanking
+O0328,2026-05-04,C127,P006,Backpack,Accessories,Chennai,Tamil Nadu,South,3,1800,0,5400,1572.29,Card
+O0329,2026-04-28,C086,P003,Headphones,Electronics,Chennai,Tamil Nadu,South,3,2800,0,8400,2033.2,COD
+O0330,2026-07-25,C153,P008,Keyboard,Electronics,Pune,Maharashtra,West,3,2200,0.1,5940.0,1588.24,Card
+O0331,2026-03-18,C102,P010,Monitor,Electronics,Pune,Maharashtra,West,2,14500,0.1,26100.0,4630.99,NetBanking
+O0332,2026-03-16,C101,P010,Monitor,Electronics,Jaipur,Rajasthan,North,2,14500,0.05,27550.0,4820.09,NetBanking
+O0333,2026-01-30,C119,P004,Office Chair,Furniture,Bhubaneswar,Odisha,East,2,8500,0.15,14450.0,3163.44,Card
+O0334,2026-04-23,C078,P002,Smartphone,Electronics,Mumbai,Maharashtra,West,4,26000,0.1,93600.0,16326.91,Card
+O0335,2026-03-06,C154,P007,Smart Watch,Electronics,Bengaluru,Karnataka,South,4,6500,0,26000,6032.97,COD
+O0336,2026-05-30,C093,P009,Water Bottle,Accessories,Delhi,Delhi,North,4,900,0.15,3060.0,1066.5,UPI
+O0337,2026-01-28,C103,P006,Backpack,Accessories,Hyderabad,Telangana,South,2,1800,0.15,3060.0,973.78,NetBanking
+O0338,2026-07-23,C131,P002,Smartphone,Electronics,Delhi,Delhi,North,1,26000,0,26000,4410.91,Card
+O0339,2026-04-25,C039,P007,Smart Watch,Electronics,Pune,Maharashtra,West,4,6500,0.15,22100.0,4914.65,NetBanking
+O0340,2026-01-07,C022,P002,Smartphone,Electronics,Jaipur,Rajasthan,North,3,26000,0.1,70200.0,10051.1,UPI
+O0341,2026-07-06,C053,P006,Backpack,Accessories,Bengaluru,Karnataka,South,3,1800,0.05,5130.0,1548.17,COD
+O0342,2026-03-31,C077,P002,Smartphone,Electronics,Jaipur,Rajasthan,North,4,26000,0.1,93600.0,15654.0,UPI
+O0343,2026-07-27,C043,P001,Laptop,Electronics,Chennai,Tamil Nadu,South,3,52000,0,156000,20734.65,Card
+O0344,2026-05-13,C119,P009,Water Bottle,Accessories,Bengaluru,Karnataka,South,2,900,0.05,1710.0,560.21,Card
+O0345,2026-07-24,C158,P003,Headphones,Electronics,Delhi,Delhi,North,2,2800,0.1,5040.0,1331.45,Card
+O0346,2026-04-26,C053,P007,Smart Watch,Electronics,Bhubaneswar,Odisha,East,4,6500,0,26000,5767.07,NetBanking
+O0347,2026-07-12,C084,P010,Monitor,Electronics,Chennai,Tamil Nadu,South,1,14500,0.15,12325.0,2249.58,Card
+O0348,2026-04-28,C081,P005,Study Desk,Furniture,Chennai,Tamil Nadu,South,4,11000,0.15,37400.0,6034.99,COD
+O0349,2026-06-06,C118,P010,Monitor,Electronics,Delhi,Delhi,North,1,14500,0.05,13775.0,2423.31,Card
+O0350,2026-07-28,C062,P010,Monitor,Electronics,Mumbai,Maharashtra,West,1,14500,0,14500,2573.35,NetBanking
+O0351,2026-01-30,C153,P006,Backpack,Accessories,Bengaluru,Karnataka,South,2,1800,0.15,3060.0,931.65,Card
+O0352,2026-05-28,C045,P007,Smart Watch,Electronics,Delhi,Delhi,North,2,6500,0.1,11700.0,2627.59,Card
+O0353,2026-05-06,C159,P003,Headphones,Electronics,Mumbai,Maharashtra,West,2,2800,0.05,5320.0,1310.43,UPI
+O0354,2026-04-02,C144,P008,Keyboard,Electronics,Coimbatore,Tamil Nadu,South,2,2200,0,4400,1176.52,COD
+O0355,2026-04-15,C145,P007,Smart Watch,Electronics,Jaipur,Rajasthan,North,4,6500,0.1,23400.0,5693.45,UPI
+O0356,2026-07-23,C074,P005,Study Desk,Furniture,Hyderabad,Telangana,South,1,11000,0.05,10450.0,1996.02,Card
+O0357,2026-07-19,C147,P010,Monitor,Electronics,Jaipur,Rajasthan,North,4,14500,0.15,49300.0,8359.69,UPI
+O0358,2026-03-10,C109,P006,Backpack,Accessories,Kolkata,West Bengal,East,1,1800,0.1,1620.0,483.0,UPI
+O0359,2026-07-08,C023,P005,Study Desk,Furniture,Hyderabad,Telangana,South,1,11000,0.1,9900.0,1875.93,COD
+O0360,2026-01-31,C043,P004,Office Chair,Furniture,Hyderabad,Telangana,South,3,8500,0.15,21675.0,4219.89,Card
+O0361,2026-07-20,C072,P004,Office Chair,Furniture,Hyderabad,Telangana,South,1,8500,0.15,7225.0,1488.11,Card
+O0362,2026-03-24,C025,P005,Study Desk,Furniture,Mumbai,Maharashtra,West,3,11000,0.15,28050.0,4504.28,Card
+O0363,2026-07-12,C034,P001,Laptop,Electronics,Delhi,Delhi,North,3,52000,0,156000,20583.1,Card
+O0364,2026-02-07,C069,P004,Office Chair,Furniture,Pune,Maharashtra,West,4,8500,0.1,30600.0,6557.98,COD
+O0365,2026-04-07,C072,P002,Smartphone,Electronics,Jaipur,Rajasthan,North,1,26000,0.1,23400.0,3729.39,NetBanking
+O0366,2026-04-27,C118,P006,Backpack,Accessories,Jaipur,Rajasthan,North,1,1800,0,1800,523.37,NetBanking
+O0367,2026-01-17,C127,P007,Smart Watch,Electronics,Kolkata,West Bengal,East,2,6500,0.1,11700.0,2538.97,NetBanking
+O0368,2026-03-24,C088,P006,Backpack,Accessories,Mumbai,Maharashtra,West,2,1800,0.15,3060.0,874.86,UPI
+O0369,2026-01-12,C041,P008,Keyboard,Electronics,Chennai,Tamil Nadu,South,1,2200,0,2200,578.21,COD
+O0370,2026-04-27,C078,P007,Smart Watch,Electronics,Coimbatore,Tamil Nadu,South,2,6500,0,13000,2791.28,Card
+O0371,2026-03-12,C043,P006,Backpack,Accessories,Chennai,Tamil Nadu,South,3,1800,0,5400,1647.68,UPI
+O0372,2026-04-12,C001,P004,Office Chair,Furniture,Mumbai,Maharashtra,West,4,8500,0,34000,6522.97,Card
+O0373,2026-05-03,C003,P003,Headphones,Electronics,Chennai,Tamil Nadu,South,2,2800,0.15,4760.0,1203.33,UPI
+O0374,2026-06-28,C059,P002,Smartphone,Electronics,Pune,Maharashtra,West,4,26000,0,104000,16732.77,COD
+O0375,2026-01-23,C036,P002,Smartphone,Electronics,Chennai,Tamil Nadu,South,3,26000,0.05,74100.0,10726.75,COD
+O0376,2026-07-18,C157,P003,Headphones,Electronics,Bengaluru,Karnataka,South,1,2800,0.15,2380.0,612.77,Card
+O0377,2026-04-23,C114,P004,Office Chair,Furniture,Pune,Maharashtra,West,2,8500,0.1,15300.0,2988.96,Card
+O0378,2026-01-23,C090,P003,Headphones,Electronics,Chennai,Tamil Nadu,South,1,2800,0.15,2380.0,596.9,COD
+O0379,2026-03-22,C154,P004,Office Chair,Furniture,Bengaluru,Karnataka,South,3,8500,0,25500,5356.87,NetBanking
+O0380,2026-07-19,C049,P005,Study Desk,Furniture,Coimbatore,Tamil Nadu,South,2,11000,0.15,18700.0,3286.02,COD
+O0381,2026-03-17,C128,P004,Office Chair,Furniture,Coimbatore,Tamil Nadu,South,4,8500,0.1,30600.0,6594.0,UPI
+O0382,2026-05-16,C146,P006,Backpack,Accessories,Coimbatore,Tamil Nadu,South,3,1800,0,5400,1644.44,COD
+O0383,2026-04-04,C018,P003,Headphones,Electronics,Kolkata,West Bengal,East,4,2800,0,11200,3128.52,UPI
+O0384,2026-03-09,C129,P001,Laptop,Electronics,Hyderabad,Telangana,South,1,52000,0.1,46800.0,6539.62,COD
+O0385,2026-04-19,C021,P002,Smartphone,Electronics,Delhi,Delhi,North,2,26000,0.05,49400.0,8726.81,Card
+O0386,2026-07-26,C017,P009,Water Bottle,Accessories,Bengaluru,Karnataka,South,3,900,0.1,2430.0,793.5,NetBanking
+O0387,2026-06-28,C112,P004,Office Chair,Furniture,Delhi,Delhi,North,1,8500,0,8500,1840.69,UPI
+O0388,2026-04-27,C045,P010,Monitor,Electronics,Bhubaneswar,Odisha,East,1,14500,0.05,13775.0,2250.24,UPI
+O0389,2026-01-04,C134,P001,Laptop,Electronics,Bengaluru,Karnataka,South,2,52000,0.1,93600.0,11407.91,NetBanking
+O0390,2026-02-12,C008,P003,Headphones,Electronics,Pune,Maharashtra,West,3,2800,0,8400,2092.8,NetBanking
+O0391,2026-07-26,C148,P005,Study Desk,Furniture,Delhi,Delhi,North,1,11000,0.05,10450.0,1792.25,UPI
+O0392,2026-05-08,C146,P009,Water Bottle,Accessories,Jaipur,Rajasthan,North,3,900,0,2700,891.04,Card
+O0393,2026-04-05,C030,P005,Study Desk,Furniture,Bengaluru,Karnataka,South,1,11000,0.15,9350.0,1617.88,Card
+O0394,2026-07-09,C121,P001,Laptop,Electronics,Kolkata,West Bengal,East,1,52000,0,52000,7811.33,NetBanking
+O0395,2026-04-09,C108,P003,Headphones,Electronics,Bengaluru,Karnataka,South,1,2800,0.15,2380.0,589.94,Card
+O0396,2026-03-24,C147,P007,Smart Watch,Electronics,Hyderabad,Telangana,South,3,6500,0.05,18525.0,4019.19,NetBanking
+O0397,2026-01-31,C012,P001,Laptop,Electronics,Kolkata,West Bengal,East,2,52000,0,104000,13293.95,COD
+O0398,2026-01-18,C117,P005,Study Desk,Furniture,Jaipur,Rajasthan,North,3,11000,0.05,31350.0,6161.67,UPI
+O0399,2026-04-05,C095,P005,Study Desk,Furniture,Hyderabad,Telangana,South,3,11000,0.15,28050.0,5337.82,COD
+O0400,2026-07-17,C105,P009,Water Bottle,Accessories,Hyderabad,Telangana,South,2,900,0,1800,629.54,UPI
+O0401,2026-03-01,C097,P006,Backpack,Accessories,Kolkata,West Bengal,East,1,1800,0.05,1710.0,547.1,NetBanking
+O0402,2026-01-27,C016,P009,Water Bottle,Accessories,Hyderabad,Telangana,South,2,900,0.1,1620.0,535.12,Card
+O0403,2026-07-02,C134,P002,Smartphone,Electronics,Mumbai,Maharashtra,West,1,26000,0,26000,3746.82,COD
+O0404,2026-06-29,C035,P008,Keyboard,Electronics,Pune,Maharashtra,West,1,2200,0.15,1870.0,553.85,COD
+O0405,2026-01-20,C034,P010,Monitor,Electronics,Bhubaneswar,Odisha,East,1,14500,0.1,13050.0,2133.7,Card
+O0406,2026-03-16,C070,P006,Backpack,Accessories,Mumbai,Maharashtra,West,4,1800,0.05,6840.0,2101.78,Card
+O0407,2026-01-20,C116,P003,Headphones,Electronics,Hyderabad,Telangana,South,1,2800,0,2800,772.17,COD
+O0408,2026-03-22,C119,P002,Smartphone,Electronics,Delhi,Delhi,North,3,26000,0,78000,12630.02,NetBanking
+O0409,2026-01-31,C084,P003,Headphones,Electronics,Chennai,Tamil Nadu,South,3,2800,0.15,7140.0,1987.68,Card
+O0410,2026-01-24,C077,P006,Backpack,Accessories,Hyderabad,Telangana,South,4,1800,0.15,6120.0,1946.42,NetBanking
+O0411,2026-07-29,C141,P001,Laptop,Electronics,Bengaluru,Karnataka,South,4,52000,0.1,187200.0,25789.02,Card
+O0412,2026-01-25,C057,P002,Smartphone,Electronics,Jaipur,Rajasthan,North,2,26000,0,52000,9335.13,Card
+O0413,2026-02-20,C020,P006,Backpack,Accessories,Delhi,Delhi,North,1,1800,0.15,1530.0,453.73,UPI
+O0414,2026-01-17,C085,P008,Keyboard,Electronics,Hyderabad,Telangana,South,2,2200,0,4400,1160.71,UPI
+O0415,2026-01-11,C102,P001,Laptop,Electronics,Jaipur,Rajasthan,North,2,52000,0.15,88400.0,12612.36,COD
+O0416,2026-01-08,C048,P007,Smart Watch,Electronics,Delhi,Delhi,North,2,6500,0.05,12350.0,2981.43,NetBanking
+O0417,2026-03-13,C063,P003,Headphones,Electronics,Jaipur,Rajasthan,North,1,2800,0.15,2380.0,607.45,NetBanking
+O0418,2026-05-08,C099,P009,Water Bottle,Accessories,Delhi,Delhi,North,4,900,0,3600,1247.37,Card
+O0419,2026-04-18,C098,P009,Water Bottle,Accessories,Hyderabad,Telangana,South,2,900,0.15,1530.0,486.86,NetBanking
+O0420,2026-05-03,C100,P008,Keyboard,Electronics,Kolkata,West Bengal,East,3,2200,0.15,5610.0,1570.26,NetBanking
+O0421,2026-02-16,C072,P006,Backpack,Accessories,Coimbatore,Tamil Nadu,South,2,1800,0,3600,1023.01,UPI
+O0422,2026-07-27,C041,P009,Water Bottle,Accessories,Jaipur,Rajasthan,North,3,900,0.15,2295.0,711.49,UPI
+O0423,2026-03-05,C100,P005,Study Desk,Furniture,Hyderabad,Telangana,South,1,11000,0,11000,1946.7,NetBanking
+O0424,2026-02-14,C008,P004,Office Chair,Furniture,Bengaluru,Karnataka,South,3,8500,0.05,24225.0,4443.85,NetBanking
+O0425,2026-05-26,C045,P003,Headphones,Electronics,Bhubaneswar,Odisha,East,2,2800,0.1,5040.0,1301.91,COD
+O0426,2026-01-10,C135,P001,Laptop,Electronics,Chennai,Tamil Nadu,South,2,52000,0.15,88400.0,13370.29,COD
+O0427,2026-01-01,C046,P010,Monitor,Electronics,Pune,Maharashtra,West,2,14500,0,29000,5114.72,NetBanking
+O0428,2026-01-16,C094,P003,Headphones,Electronics,Coimbatore,Tamil Nadu,South,2,2800,0,5600,1378.39,UPI
+O0429,2026-04-06,C035,P010,Monitor,Electronics,Delhi,Delhi,North,1,14500,0.05,13775.0,2450.98,Card
+O0430,2026-07-07,C144,P008,Keyboard,Electronics,Delhi,Delhi,North,3,2200,0,6600,1793.3,NetBanking
+O0431,2026-02-27,C076,P003,Headphones,Electronics,Bhubaneswar,Odisha,East,4,2800,0.05,10640.0,2666.81,Card
+O0432,2026-02-15,C155,P010,Monitor,Electronics,Coimbatore,Tamil Nadu,South,4,14500,0.15,49300.0,9303.14,NetBanking
+O0433,2026-07-27,C020,P004,Office Chair,Furniture,Bhubaneswar,Odisha,East,1,8500,0.1,7650.0,1639.96,Card
+O0434,2026-03-30,C068,P003,Headphones,Electronics,Pune,Maharashtra,West,1,2800,0.05,2660.0,697.28,Card
+O0435,2026-03-05,C013,P006,Backpack,Accessories,Chennai,Tamil Nadu,South,3,1800,0,5400,1572.39,COD
+O0436,2026-04-23,C090,P003,Headphones,Electronics,Delhi,Delhi,North,4,2800,0.1,10080.0,2466.87,COD
+O0437,2026-01-26,C009,P010,Monitor,Electronics,Jaipur,Rajasthan,North,2,14500,0,29000,4986.51,NetBanking
+O0438,2026-01-06,C097,P005,Study Desk,Furniture,Pune,Maharashtra,West,1,11000,0,11000,2049.6,Card
+O0439,2026-07-07,C158,P009,Water Bottle,Accessories,Chennai,Tamil Nadu,South,1,900,0.05,855.0,278.93,COD
+O0440,2026-06-30,C041,P007,Smart Watch,Electronics,Coimbatore,Tamil Nadu,South,2,6500,0.15,11050.0,2369.23,UPI
+O0441,2026-01-26,C139,P004,Office Chair,Furniture,Pune,Maharashtra,West,2,8500,0.1,15300.0,2939.32,NetBanking
+O0442,2026-06-19,C147,P005,Study Desk,Furniture,Mumbai,Maharashtra,West,2,11000,0,22000,4356.32,COD
+O0443,2026-02-09,C154,P006,Backpack,Accessories,Coimbatore,Tamil Nadu,South,1,1800,0.1,1620.0,512.72,COD
+O0444,2026-02-21,C021,P001,Laptop,Electronics,Chennai,Tamil Nadu,South,2,52000,0,104000,13985.13,COD
+O0445,2026-01-30,C068,P007,Smart Watch,Electronics,Mumbai,Maharashtra,West,4,6500,0.1,23400.0,5012.39,UPI
+O0446,2026-06-14,C095,P007,Smart Watch,Electronics,Kolkata,West Bengal,East,2,6500,0.05,12350.0,2650.07,Card
+O0447,2026-04-25,C069,P005,Study Desk,Furniture,Coimbatore,Tamil Nadu,South,4,11000,0.1,39600.0,7502.77,UPI
+O0448,2026-02-08,C151,P002,Smartphone,Electronics,Chennai,Tamil Nadu,South,3,26000,0.15,66300.0,10836.11,Card
+O0449,2026-05-22,C122,P007,Smart Watch,Electronics,Coimbatore,Tamil Nadu,South,4,6500,0.15,22100.0,4917.63,Card
+O0450,2026-05-02,C133,P002,Smartphone,Electronics,Mumbai,Maharashtra,West,4,26000,0,104000,16631.26,Card
+O0451,2026-01-31,C033,P003,Headphones,Electronics,Jaipur,Rajasthan,North,2,2800,0,5600,1386.9,UPI
+O0452,2026-04-19,C067,P007,Smart Watch,Electronics,Chennai,Tamil Nadu,South,2,6500,0,13000,2816.26,NetBanking
+O0453,2026-07-06,C084,P002,Smartphone,Electronics,Chennai,Tamil Nadu,South,4,26000,0.15,88400.0,14506.95,NetBanking
+O0454,2026-05-14,C038,P001,Laptop,Electronics,Jaipur,Rajasthan,North,4,52000,0,208000,29831.84,UPI
+O0455,2026-01-28,C106,P002,Smartphone,Electronics,Bhubaneswar,Odisha,East,3,26000,0.15,66300.0,9599.88,NetBanking
+O0456,2026-04-09,C104,P010,Monitor,Electronics,Jaipur,Rajasthan,North,4,14500,0,58000,10620.5,Card
+O0457,2026-06-08,C085,P007,Smart Watch,Electronics,Bhubaneswar,Odisha,East,1,6500,0.1,5850.0,1254.34,Card
+O0458,2026-01-13,C078,P005,Study Desk,Furniture,Jaipur,Rajasthan,North,3,11000,0,33000,6154.02,NetBanking
+O0459,2026-03-13,C114,P002,Smartphone,Electronics,Jaipur,Rajasthan,North,2,26000,0,52000,8735.0,NetBanking
+O0460,2026-03-10,C105,P010,Monitor,Electronics,Delhi,Delhi,North,1,14500,0,14500,2498.8,COD
+O0461,2026-07-14,C017,P006,Backpack,Accessories,Kolkata,West Bengal,East,1,1800,0.15,1530.0,441.16,NetBanking
+O0462,2026-07-01,C008,P007,Smart Watch,Electronics,Kolkata,West Bengal,East,2,6500,0.15,11050.0,2373.83,Card
+O0463,2026-02-19,C093,P001,Laptop,Electronics,Hyderabad,Telangana,South,2,52000,0,104000,14741.17,Card
+O0464,2026-03-12,C062,P008,Keyboard,Electronics,Pune,Maharashtra,West,4,2200,0,8800,2400.23,NetBanking
+O0465,2026-05-06,C090,P008,Keyboard,Electronics,Bhubaneswar,Odisha,East,2,2200,0.1,3960.0,1095.04,NetBanking
+O0466,2026-02-11,C042,P002,Smartphone,Electronics,Mumbai,Maharashtra,West,3,26000,0,78000,12833.92,Card
+O0467,2026-02-26,C003,P004,Office Chair,Furniture,Hyderabad,Telangana,South,3,8500,0.1,22950.0,4577.81,COD
+O0468,2026-02-03,C079,P010,Monitor,Electronics,Bengaluru,Karnataka,South,1,14500,0,14500,2608.61,NetBanking
+O0469,2026-04-19,C078,P006,Backpack,Accessories,Delhi,Delhi,North,4,1800,0.05,6840.0,2129.1,COD
+O0470,2026-05-30,C156,P001,Laptop,Electronics,Chennai,Tamil Nadu,South,3,52000,0.15,132600.0,17782.5,NetBanking
+O0471,2026-03-18,C084,P008,Keyboard,Electronics,Chennai,Tamil Nadu,South,1,2200,0.05,2090.0,544.37,NetBanking
+O0472,2026-03-08,C015,P004,Office Chair,Furniture,Mumbai,Maharashtra,West,2,8500,0.15,14450.0,2736.56,COD
+O0473,2026-06-19,C067,P003,Headphones,Electronics,Pune,Maharashtra,West,1,2800,0.1,2520.0,605.06,COD
+O0474,2026-04-14,C057,P001,Laptop,Electronics,Delhi,Delhi,North,2,52000,0.05,98800.0,12936.67,COD
+O0475,2026-06-21,C143,P009,Water Bottle,Accessories,Pune,Maharashtra,West,3,900,0,2700,854.21,Card
+O0476,2026-03-17,C144,P008,Keyboard,Electronics,Chennai,Tamil Nadu,South,2,2200,0.05,4180.0,1132.75,Card
+O0477,2026-06-24,C079,P002,Smartphone,Electronics,Pune,Maharashtra,West,2,26000,0.05,49400.0,8450.7,COD
+O0478,2026-07-21,C031,P006,Backpack,Accessories,Pune,Maharashtra,West,3,1800,0.15,4590.0,1414.81,COD
+O0479,2026-01-14,C129,P010,Monitor,Electronics,Bhubaneswar,Odisha,East,1,14500,0.1,13050.0,2015.22,UPI
+O0480,2026-06-24,C039,P009,Water Bottle,Accessories,Delhi,Delhi,North,3,900,0.1,2430.0,845.25,Card
+O0481,2026-02-21,C047,P007,Smart Watch,Electronics,Pune,Maharashtra,West,4,6500,0,26000,6170.96,UPI
+O0482,2026-05-05,C071,P003,Headphones,Electronics,Pune,Maharashtra,West,3,2800,0,8400,2350.42,Card
+O0483,2026-07-14,C023,P010,Monitor,Electronics,Bengaluru,Karnataka,South,2,14500,0.1,26100.0,4139.24,Card
+O0484,2026-06-07,C099,P007,Smart Watch,Electronics,Delhi,Delhi,North,4,6500,0.1,23400.0,4946.45,UPI
+O0485,2026-01-10,C136,P004,Office Chair,Furniture,Kolkata,West Bengal,East,3,8500,0,25500,4700.15,Card
+O0486,2026-01-05,C027,P004,Office Chair,Furniture,Coimbatore,Tamil Nadu,South,2,8500,0.05,16150.0,3351.39,COD
+O0487,2026-05-09,C077,P005,Study Desk,Furniture,Bhubaneswar,Odisha,East,2,11000,0,22000,3675.02,NetBanking
+O0488,2026-04-27,C035,P010,Monitor,Electronics,Kolkata,West Bengal,East,3,14500,0.1,39150.0,6047.93,NetBanking
+O0489,2026-05-06,C058,P004,Office Chair,Furniture,Pune,Maharashtra,West,2,8500,0.1,15300.0,3354.3,Card
+O0490,2026-02-24,C010,P010,Monitor,Electronics,Coimbatore,Tamil Nadu,South,2,14500,0,29000,5084.75,COD
+O0491,2026-06-13,C028,P009,Water Bottle,Accessories,Mumbai,Maharashtra,West,1,900,0.15,765.0,237.31,UPI
+O0492,2026-01-13,C065,P007,Smart Watch,Electronics,Chennai,Tamil Nadu,South,4,6500,0.1,23400.0,5734.32,COD
+O0493,2026-06-29,C026,P004,Office Chair,Furniture,Bengaluru,Karnataka,South,1,8500,0.05,8075.0,1640.56,NetBanking
+O0494,2026-06-09,C159,P003,Headphones,Electronics,Bhubaneswar,Odisha,East,4,2800,0,11200,2906.81,UPI
+O0495,2026-03-14,C068,P002,Smartphone,Electronics,Chennai,Tamil Nadu,South,4,26000,0,104000,16186.55,Card
+O0496,2026-04-02,C054,P005,Study Desk,Furniture,Delhi,Delhi,North,2,11000,0,22000,3917.64,COD
+O0497,2026-03-26,C147,P001,Laptop,Electronics,Hyderabad,Telangana,South,1,52000,0,52000,6433.69,COD
+O0498,2026-02-08,C060,P009,Water Bottle,Accessories,Chennai,Tamil Nadu,South,1,900,0,900,282.43,COD
+O0499,2026-03-17,C011,P008,Keyboard,Electronics,Mumbai,Maharashtra,West,1,2200,0,2200,588.44,NetBanking
+O0500,2026-04-03,C012,P007,Smart Watch,Electronics,Pune,Maharashtra,West,1,6500,0,6500,1403.68,UPI
